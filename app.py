@@ -20,9 +20,10 @@ MODEL_NAME = "gogamza/kobart-summarization"  # 여기를 변경하세요
 
 # GPU 사용방법 -- 
 # 1. python 버전 3.11 종류 설치(설치할때 환경변수 체크)
-# 1-2. CUDA 12.1 버전 설치(환경변수 체크)
-# 2. 설치한 파이썬 버전에서 venv 가상환경 생성
-# 3. 가상환경 활성화 myenv\Scripts\activate
+# 1-2. CUDA 12.1 버전 설치(환경변수 자동입력됨)
+#    --> https://developer.nvidia.com/cuda-12-1-0-download-archive
+# 2. 설치한 파이썬 버전에서 venv 가상환경 생성 python -m venv venv
+# 3. 가상환경 활성화 venv\Scripts\activate
 # 4. CUDA 12.1 버전의 PyTorch를 설치 
 #     --> pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121 --no-cache-dir
 # 가상환경 활성화 상태에서 나머지 라이브러리 설치
